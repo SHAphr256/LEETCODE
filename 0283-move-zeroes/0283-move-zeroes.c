@@ -15,5 +15,8 @@ void moveZeroes(int* nums, int numsSize) {
             l++;
             r++;
         }
+        else if(nums[l]!=0 && nums[r]==0){
+            r++;
+        }
     }
 }
