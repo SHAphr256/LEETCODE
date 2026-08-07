@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/itsphr404/leetcode/tree/master/0125-valid-palindrome) |
+| [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
 | [0680-valid-palindrome-ii](https://github.com/itsphr404/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [1768-merge-strings-alternately](https://github.com/itsphr404/leetcode/tree/master/1768-merge-strings-alternately) |
 | [3884-first-matching-character-from-both-ends](https://github.com/itsphr404/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/itsphr404/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/itsphr404/leetcode/tree/master/0229-majority-element-ii) |
+| [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/itsphr404/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3731-find-missing-elements](https://github.com/itsphr404/leetcode/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/itsphr404/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/itsphr404/leetcode/tree/master/0229-majority-element-ii) |
+| [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/itsphr404/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3731-find-missing-elements](https://github.com/itsphr404/leetcode/tree/master/3731-find-missing-elements) |
 ## Counting Sort
@@ -67,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/itsphr404/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
