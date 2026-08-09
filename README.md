@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
 | [0680-valid-palindrome-ii](https://github.com/itsphr404/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [1768-merge-strings-alternately](https://github.com/itsphr404/leetcode/tree/master/1768-merge-strings-alternately) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsphr404/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3884-first-matching-character-from-both-ends](https://github.com/itsphr404/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/itsphr404/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/itsphr404/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/itsphr404/leetcode/tree/master/1619-mean-of-array-after-removing-some-elements) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsphr404/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2706-buy-two-chocolates](https://github.com/itsphr404/leetcode/tree/master/2706-buy-two-chocolates) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/itsphr404/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3731-find-missing-elements](https://github.com/itsphr404/leetcode/tree/master/3731-find-missing-elements) |
