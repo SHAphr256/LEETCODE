@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/itsphr404/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/itsphr404/leetcode/tree/master/0125-valid-palindrome) |
 | [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
 | [0680-valid-palindrome-ii](https://github.com/itsphr404/leetcode/tree/master/0680-valid-palindrome-ii) |
