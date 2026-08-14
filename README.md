@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/itsphr404/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/itsphr404/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/itsphr404/leetcode/tree/master/1512-number-of-good-pairs) |
+| [2413-smallest-even-multiple](https://github.com/itsphr404/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/itsphr404/leetcode/tree/master/2469-convert-the-temperature) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/itsphr404/leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2769-find-the-maximum-achievable-number](https://github.com/itsphr404/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
@@ -133,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/itsphr404/leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/itsphr404/leetcode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
