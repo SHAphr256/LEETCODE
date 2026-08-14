@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/itsphr404/leetcode/tree/master/0709-to-lower-case) |
 | [1768-merge-strings-alternately](https://github.com/itsphr404/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsphr404/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2942-find-words-containing-character](https://github.com/itsphr404/leetcode/tree/master/2942-find-words-containing-character) |
 | [3884-first-matching-character-from-both-ends](https://github.com/itsphr404/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsphr404/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2706-buy-two-chocolates](https://github.com/itsphr404/leetcode/tree/master/2706-buy-two-chocolates) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/itsphr404/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2942-find-words-containing-character](https://github.com/itsphr404/leetcode/tree/master/2942-find-words-containing-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/itsphr404/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2974-minimum-number-game](https://github.com/itsphr404/leetcode/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/itsphr404/leetcode/tree/master/3731-find-missing-elements) |
