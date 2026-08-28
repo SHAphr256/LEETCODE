@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0605-can-place-flowers](https://github.com/itsphr404/leetcode/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/itsphr404/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2706-buy-two-chocolates](https://github.com/itsphr404/leetcode/tree/master/2706-buy-two-chocolates) |
 ## Array
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1848-minimum-distance-to-the-target-element](https://github.com/itsphr404/leetcode/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/itsphr404/leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsphr404/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2706-buy-two-chocolates](https://github.com/itsphr404/leetcode/tree/master/2706-buy-two-chocolates) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/itsphr404/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/itsphr404/leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/itsphr404/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/itsphr404/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/itsphr404/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/itsphr404/leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/itsphr404/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/itsphr404/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -94,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/itsphr404/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/itsphr404/leetcode/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/itsphr404/leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2706-buy-two-chocolates](https://github.com/itsphr404/leetcode/tree/master/2706-buy-two-chocolates) |
 | [2974-minimum-number-game](https://github.com/itsphr404/leetcode/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/itsphr404/leetcode/tree/master/3731-find-missing-elements) |
@@ -142,10 +146,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/itsphr404/leetcode/tree/master/2974-minimum-number-game) |
 ## Simulation
 |  |
 | ------- |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/itsphr404/leetcode/tree/master/2974-minimum-number-game) |
 ## Sliding Window
 |  |
