@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/itsphr404/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/itsphr404/leetcode/tree/master/0229-majority-element-ii) |
+| [0238-product-of-array-except-self](https://github.com/itsphr404/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/itsphr404/leetcode/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/itsphr404/leetcode/tree/master/0605-can-place-flowers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/itsphr404/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -184,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/itsphr404/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1539-kth-missing-positive-number](https://github.com/itsphr404/leetcode/tree/master/1539-kth-missing-positive-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/itsphr404/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
