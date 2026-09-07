@@ -1,17 +1,28 @@
 int minimumSum(int* nums, int numsSize) {
-    int i,j,k;
-    int minsum=2500;
-    for(i=0;i<numsSize-2;i++){
-       for(j=i+1;j<numsSize-1;j++){
-            for(k=j+1;k<numsSize;k++){
-                if(nums[i]<nums[j] && nums[k]<nums[j]){
-                    int sum=(nums[i]+nums[j]+nums[k]);
-                    if(sum<minsum) minsum=sum;
-                }
-            }
-       }
 
+    int minsum=INT_MAX;
+    for(int j=1;j<numsSize-1;j++){
+        int leftmin=INT_MAX;
+        int rightmin=INT_MAX;
+        for(int i=0;i<j;i++){
+            if(nums[i]<nums[j]){
+                int lmin=nums[i];
+                if(lmin<leftmin) leftmin=lmin;
+                
+            }
+        }
+        for(int k=j+1;k<numsSize;k++){
+            if(nums[k]<nums[j]){
+                int rmin=nums[k];
+                if(rmin<rightmin) rightmin=rmin;
+                
+            }
+        }
+        if(leftmin!=INT_MAX && rightmin!=INT_MAX){
+            int sum=leftmin+nums[j]+rightmin;
+            if(sum<minsum) minsum=sum;
+        }
     }
-    if(minsum==2500) return -1;
+    if(minsum==INT_MAX) return -1;
     return minsum;
 }
