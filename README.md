@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/itsphr404/leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/itsphr404/leetcode/tree/master/0283-move-zeroes) |
 | [0680-valid-palindrome-ii](https://github.com/itsphr404/leetcode/tree/master/0680-valid-palindrome-ii) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
 | [0169-majority-element](https://github.com/itsphr404/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/itsphr404/leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/itsphr404/leetcode/tree/master/0238-product-of-array-except-self) |
@@ -215,9 +217,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
 | [1143-longest-common-subsequence](https://github.com/itsphr404/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/itsphr404/leetcode/tree/master/1143-longest-common-subsequence) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
