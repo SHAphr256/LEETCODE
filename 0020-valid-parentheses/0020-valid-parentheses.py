@@ -4,25 +4,18 @@ class Solution(object):
         :type s: str
         :rtype: bool
         """
-        self.stack=[]
-        for i in s:
-            if i=='(' or i=='[' or i=='{':
-                self.stack.append(i)
+        stack = []
+        for ch in s:
+            if ch == '(':
+                stack.append(')')
+            elif ch == '{':
+                stack.append('}')
+            elif ch == '[':
+                stack.append(']')
             else:
-                if not self.stack:
+                if not stack or stack.pop() != ch:
                     return False
-                if i=='}' and self.stack[-1]=='{':
-                    self.stack.pop()
-                elif i==']' and self.stack[-1]=='[':
-                    self.stack.pop()
-                elif i==')' and self.stack[-1]=='(':
-                    self.stack.pop()
-                else:
-                    return False
-        if len(self.stack)==0: 
-            return True 
-        else:
-            return False
+        return len(stack) == 0
         
         
         
