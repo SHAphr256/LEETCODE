@@ -5,12 +5,10 @@ class Solution(object):
         :rtype: bool
         """
         mp={}
-        for i in range(10):
-            mp[i]=0
         for i in num:
             a=int(i)
-            mp[a]+=1
+            mp[a]=mp.get(a,0)+1
         for i in range(len(num)):
-            if mp[i]!=int(num[i]):
+            if mp.get(i,0)!=int(num[i]):
                 return False
         return True
