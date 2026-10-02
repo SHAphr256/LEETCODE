@@ -6,8 +6,8 @@ class Solution(object):
         """
         mp={}
         for i in num:
-            a=int(i)
-            mp[a]=mp.get(a,0)+1
+            
+            mp[int(i)]=mp.get(int(i),0)+1
         for i in range(len(num)):
             if mp.get(i,0)!=int(num[i]):
                 return False
