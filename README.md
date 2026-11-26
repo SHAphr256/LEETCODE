@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/itsphr404/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/itsphr404/leetcode/tree/master/0066-plus-one) |
 | [0728-self-dividing-numbers](https://github.com/itsphr404/leetcode/tree/master/0728-self-dividing-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/itsphr404/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/itsphr404/leetcode/tree/master/0062-unique-paths) |
 | [0678-valid-parenthesis-string](https://github.com/itsphr404/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/itsphr404/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
@@ -337,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/itsphr404/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1670-design-front-middle-back-queue](https://github.com/itsphr404/leetcode/tree/master/1670-design-front-middle-back-queue) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/itsphr404/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
