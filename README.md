@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/itsphr404/leetcode/tree/master/0205-isomorphic-strings) |
 | [0345-reverse-vowels-of-a-string](https://github.com/itsphr404/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
+| [0402-remove-k-digits](https://github.com/itsphr404/leetcode/tree/master/0402-remove-k-digits) |
 | [0434-number-of-segments-in-a-string](https://github.com/itsphr404/leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/itsphr404/leetcode/tree/master/0520-detect-capital) |
 | [0678-valid-parenthesis-string](https://github.com/itsphr404/leetcode/tree/master/0678-valid-parenthesis-string) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/itsphr404/leetcode/tree/master/0402-remove-k-digits) |
 | [0605-can-place-flowers](https://github.com/itsphr404/leetcode/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/itsphr404/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/itsphr404/leetcode/tree/master/0680-valid-palindrome-ii) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/itsphr404/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/itsphr404/leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/itsphr404/leetcode/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/itsphr404/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0853-car-fleet](https://github.com/itsphr404/leetcode/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/itsphr404/leetcode/tree/master/0856-score-of-parentheses) |
@@ -306,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/itsphr404/leetcode/tree/master/0402-remove-k-digits) |
 | [0853-car-fleet](https://github.com/itsphr404/leetcode/tree/master/0853-car-fleet) |
 ## Design
 |  |
