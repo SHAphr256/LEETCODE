@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/itsphr404/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/itsphr404/leetcode/tree/master/0066-plus-one) |
 | [0728-self-dividing-numbers](https://github.com/itsphr404/leetcode/tree/master/0728-self-dividing-numbers) |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/itsphr404/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/itsphr404/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/itsphr404/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/itsphr404/leetcode/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/itsphr404/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Geometry
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/itsphr404/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 | [1539-kth-missing-positive-number](https://github.com/itsphr404/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/itsphr404/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Prefix Sum
@@ -358,8 +361,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/itsphr404/leetcode/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 ## Matrix
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/itsphr404/leetcode/tree/master/0063-unique-paths-ii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
