@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/itsphr404/leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/itsphr404/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/itsphr404/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/itsphr404/leetcode/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/itsphr404/leetcode/tree/master/0063-unique-paths-ii) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/itsphr404/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/itsphr404/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 | [1539-kth-missing-positive-number](https://github.com/itsphr404/leetcode/tree/master/1539-kth-missing-positive-number) |
