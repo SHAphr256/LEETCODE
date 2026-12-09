@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/itsphr404/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/itsphr404/leetcode/tree/master/0066-plus-one) |
+| [0258-add-digits](https://github.com/itsphr404/leetcode/tree/master/0258-add-digits) |
 | [0728-self-dividing-numbers](https://github.com/itsphr404/leetcode/tree/master/0728-self-dividing-numbers) |
 | [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/itsphr404/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/itsphr404/leetcode/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/itsphr404/leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/itsphr404/leetcode/tree/master/2974-minimum-number-game) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/itsphr404/leetcode/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/itsphr404/leetcode/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/itsphr404/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
