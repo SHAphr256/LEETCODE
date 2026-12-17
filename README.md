@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/itsphr404/leetcode/tree/master/2469-convert-the-temperature) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/itsphr404/leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/itsphr404/leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
+| [2739-total-distance-traveled](https://github.com/itsphr404/leetcode/tree/master/2739-total-distance-traveled) |
 | [2769-find-the-maximum-achievable-number](https://github.com/itsphr404/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/itsphr404/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/itsphr404/leetcode/tree/master/3360-stone-removal-game) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/itsphr404/leetcode/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/itsphr404/leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/itsphr404/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2739-total-distance-traveled](https://github.com/itsphr404/leetcode/tree/master/2739-total-distance-traveled) |
 | [2974-minimum-number-game](https://github.com/itsphr404/leetcode/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/itsphr404/leetcode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/itsphr404/leetcode/tree/master/3498-reverse-degree-of-a-string) |
