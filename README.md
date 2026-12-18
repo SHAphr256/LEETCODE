@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/itsphr404/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/itsphr404/leetcode/tree/master/0066-plus-one) |
+| [0172-factorial-trailing-zeroes](https://github.com/itsphr404/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0258-add-digits](https://github.com/itsphr404/leetcode/tree/master/0258-add-digits) |
 | [0728-self-dividing-numbers](https://github.com/itsphr404/leetcode/tree/master/0728-self-dividing-numbers) |
 | [1201-ugly-number-iii](https://github.com/itsphr404/leetcode/tree/master/1201-ugly-number-iii) |
