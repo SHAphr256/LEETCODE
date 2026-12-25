@@ -1,18 +1,10 @@
-class Solution(object):
-    def twoSum(self, nums, target):
-        """
-        :type nums: List[int]
-        :type target: int
-        :rtype: List[int]
-        """
-        ans=[]
-        
-        for i in range(len(nums)):
+class Solution:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        arr=[]
+        for i in range(len(nums)-1):
             for j in range(i+1,len(nums)):
-                if(nums[i]+nums[j]==target):
-                    ans.append(i)
-                    ans.append(j)
+                if nums[i]+nums[j]==target:
+                    arr.append(i)
+                    arr.append(j)
                     
-            
-
-        return ans
+        return arr
