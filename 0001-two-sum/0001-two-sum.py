@@ -1,10 +1,11 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        arr=[]
-        for i in range(len(nums)-1):
-            for j in range(i+1,len(nums)):
-                if nums[i]+nums[j]==target:
-                    arr.append(i)
-                    arr.append(j)
-                    
-        return arr
+        seen = {}
+        for i in range(len(nums)):
+            val = nums[i]
+            diff = target - val
+            if diff in seen:
+                return[seen[diff],i]
+            seen[val] = i
+        return [-1,-1]
+            
