@@ -1,0 +1,16 @@
+name: Mirror to personal
+on: push
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f --env-filter 'export GIT_AUTHOR_EMAIL="pranavhrao6@gmail.com"' HEAD
+          mkdir -p ~/.ssh
+          echo "${{ secrets.MIRROR_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan github.com >> ~/.ssh/known_hosts
+          git push --force git@github.com:SHAphr256/LEETCODE.git HEAD:main
