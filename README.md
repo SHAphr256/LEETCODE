@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsphr404/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsphr404/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/itsphr404/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/itsphr404/leetcode/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/itsphr404/leetcode/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2315-count-asterisks](https://github.com/itsphr404/leetcode/tree/master/2315-count-asterisks) |
 | [2351-first-letter-to-appear-twice](https://github.com/itsphr404/leetcode/tree/master/2351-first-letter-to-appear-twice) |
