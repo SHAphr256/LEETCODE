@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/itsphr404/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/itsphr404/leetcode/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/itsphr404/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/itsphr404/leetcode/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/itsphr404/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0605-can-place-flowers](https://github.com/itsphr404/leetcode/tree/master/0605-can-place-flowers) |
 | [0735-asteroid-collision](https://github.com/itsphr404/leetcode/tree/master/0735-asteroid-collision) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/itsphr404/leetcode/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/itsphr404/leetcode/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/itsphr404/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/itsphr404/leetcode/tree/master/0496-next-greater-element-i) |
 | [1357-apply-discount-every-n-orders](https://github.com/itsphr404/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/itsphr404/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/itsphr404/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/itsphr404/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/itsphr404/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0402-remove-k-digits](https://github.com/itsphr404/leetcode/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/itsphr404/leetcode/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/itsphr404/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/itsphr404/leetcode/tree/master/0735-asteroid-collision) |
 | [0853-car-fleet](https://github.com/itsphr404/leetcode/tree/master/0853-car-fleet) |
@@ -383,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/itsphr404/leetcode/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/itsphr404/leetcode/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/itsphr404/leetcode/tree/master/0496-next-greater-element-i) |
 | [0853-car-fleet](https://github.com/itsphr404/leetcode/tree/master/0853-car-fleet) |
 ## Design
 |  |
