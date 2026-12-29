@@ -1,5 +1,8 @@
 name: Mirror to personal
 on: push
+concurrency:
+  group: mirror
+  cancel-in-progress: false
 jobs:
   mirror:
     runs-on: ubuntu-latest
@@ -7,6 +10,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
       - run: |
           FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f --env-filter 'export GIT_AUTHOR_EMAIL="pranavhrao6@gmail.com"' HEAD
           mkdir -p ~/.ssh
