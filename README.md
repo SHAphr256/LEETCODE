@@ -475,4 +475,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/itsphr404/leetcode/tree/master/0796-rotate-string) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/itsphr404/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
